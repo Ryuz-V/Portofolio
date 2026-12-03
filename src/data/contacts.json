@@ -1,0 +1,20 @@
+[
+  { "id": "github", "name": "GitHub", "icon": "github", "href": "https://github.com/Ryuz-V" },
+  { "id": "linkedin", "name": "LinkedIn", "icon": "linkedin", "href": "https://www.linkedin.com/in/jathniel-urda-167a7834a/" },
+  { "id": "twitter", "name": "Twitter", "icon": "twitter", "href": "https://x.com/Niel_lah" },
+  { "id": "facebook", "name": "Facebook", "icon": "facebook", "href": "https://www.facebook.com/profile.php?id=100074383345625" },
+  { "id": "whatsapp", "name": "WhatsApp", "icon": "whatsapp", "href": "#" },
+  { "id": "discord", "name": "Discord", "icon": "discord", "href": "https://discordapp.com/users/906879566847549471" },
+  { "id": "devto", "name": "dev.to", "icon": "devto", "href": "https://dev.to/ryuzv" },
+  { "id": "instagram", "name": "Instagram", "icon": "instagram", "href": "https://www.instagram.com/ryuzzv_/" },
+  { "id": "jsr", "name": "jsr", "icon": "jsr", "href": "https://jsr.io/user/82822113-6268-4a3f-aced-b6957020531d" },
+  { "id": "npm", "name": "npm", "icon": "npm", "href": "https://www.npmjs.com/~ryuz_v" },
+  { "id": "rootme", "name": "Root Me", "icon": "rootme", "href": "#" },
+  { "id": "codingame", "name": "CodinGame", "icon": "codingame", "href": "https://www.codingame.com/profile/4cf473b54e4f632c42b61a6b236084621262947" },
+  { "id": "leetcode", "name": "LeetCode", "icon": "leetcode", "href": "https://leetcode.com/u/ryuz-v/" },
+  { "id": "anilist", "name": "AniList", "icon": "anilist", "href": "https://anilist.co/user/RyuzV/" },
+  { "id": "mail", "name": "Mail", "icon": "mail", "href": "mailto:urdhajathniel@gmail.com" },
+  { "id": "myanimelist", "name": "Myanimelist", "icon": "myanimelist", "href": "mailto:urdhajathniel@gmail.com" },
+  { "id": "sponsor", "name": "Sponsor me!", "icon": "sponsor", "href": "#" }
+]
+

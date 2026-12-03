@@ -2,13 +2,16 @@
 
 import React, { useState } from "react";
 import dynamic from "next/dynamic";
+import useSWR from "swr";
 import styles from "./Achievements.module.css";
+import initialAchievements from "@/data/achievements.json";
 
 const PdfRenderer = dynamic(() => import("./PdfRenderer"), { ssr: false });
 
 const isPdf = (url: string) => url.toLowerCase().endsWith(".pdf");
+const fetcher = (url: string) => fetch(url).then((res) => res.json());
 
-type Achievement = {
+export type Achievement = {
   id: string;
   title: string;
   date: string;
@@ -23,115 +26,15 @@ type Achievement = {
   documentation?: string[];
 };
 
-const achievements: Achievement[] = [
-  {
-    id: "azure-ai",
-    title: "Preparation Course for Azure AI Fundamentals (AI-900)",
-    date: "Fri, Jul 25 2025",
-    image: "/file/cer_4.pdf",
-    descriptionEn: "Organized by Mereka Academy in collaboration with Komdigi and Microsoft, a seminar was held for all schools and the general public to discuss the use of Azure AI.",
-    descriptionId: "Diselengarakan oleh Mereka Academy dan bekerja sama dengan Komdigi dan Microsoft melakukan seminar untuk seluruh Sekolah dan umum dengan membahas penggunaan Azure AI.",
-    organizer: "Mereka Academy,Komdigi,Microsof",
-    location: "Online [Website]",
-    role: "Participant",
-    topic: "Azure AI Fundamentals (AI-900)",
-    duration: "N/A",
-  },
-  {
-    id: "Dilesin-git",
-    title: "Dilesen Git For Beginer",
-    date: "Oct 27 2025",
-    image: "/file/cer_5.pdf",
-    descriptionEn: "This certificate was awarded for participating in the bust study.",
-    descriptionId: "Sertifikat ini diberikan karena telah berpartisipasi dalam studi bust.",
-    organizer: "Dilesin",
-    location: "Online [Zoom]",
-    role: "Participant",
-    topic: "Git For Beginer",
-    duration: "1 H 12 M 21 S",
-  },
-  {
-    id: "jagoan-hosting-2025",
-    title: "Jagoan Hosting Infra Competition 2025",
-    date: "Dec 6 2025",
-    image: "/file/cer_6.pdf",
-    descriptionEn: "This certificate was awarded for participating in the landscape study.",
-    descriptionId: "Sertifikat ini diberikan karena telah berpartisipasi dalam studi lanskap.",
-    organizer: "Jagoan Hosting",
-    location: "N/A",
-    role: "Participant",
-    topic: "Competition",
-    duration: "N/A",
-  },
-  {
-    id: "ai-asean",
-    title: "AI For Asean",
-    date: "Sep 23 2026",
-    image: "/file/cer_7.pdf",
-    descriptionEn: "Certificate of attendance and completion of the seminar organized by the ASEAN Foundation on the wise use of AI in today's modern AI era",
-    descriptionId: "Sertifikat penghargaan kehadiran dan menyelesaikan seminar yang diselengarakan oleh ASEAN Foundation untuk penggunaan AI yang bijak pada era modern AI saat ini",
-    organizer: "AI Ready ASEAN, ASEAN Foundation",
-    location: "Online [Zoom, Webisite]",
-    role: "Participant",
-    topic: "AI",
-    duration: "N/A",
-  },
-  {
-    id: "forum-genre",
-    title: "Pelantikan Dan Seminar Forum Genre Kabupaten Banyumas",
-    date: "June 21 2025",
-    image: "/images/cer_1.png",
-    descriptionEn: "Participated in the inauguration and seminar of the Forum Genre Kabupaten Banyumas held at the Purwokerto Kidul Village Office and attended by all members of the Forum Genre from various schools",
-    descriptionId: "Mengikuti Kegiatan Pelantikan Dan Seminar Forum Genre Kabupaten Banyumas yang diselenggarakan di Kantor Keluharan Purwokerto Kidul dan diikuti oleh seluruh anggota Forum Genre dari berbagai sekolah",
-    organizer: "Forum Genre Kabupaten Banyumas",
-    location: "Kantor Keluharan Purwokerto Kidul",
-    role: "Participant",
-    topic: "N/A",
-    duration: "N/A",
-  },
-  {
-    id: "dies-natalist",
-    title: "Dies Natalist Tech for good",
-    date: "Dec 6 2024",
-    image: "/images/cer_2.png",
-    descriptionEn: "Certificate of appreciation for participating in the UI/UX competition (Tech for good Antarmuka Untuk Dampak Sosial)",
-    descriptionId: "Sertifikat pengharagaan terhadap berpartisipasi dalam kompetisi UI/UX (Tech for good Antarmuka Untuk Dampak Sosial)",
-    organizer: "Universitas Ma'arif Nahdlatul Ulama ",
-    location: "N/A",
-    role: "Participant",
-    topic: "Competition",
-    duration: "N/A",
-  },
-  {
-    id: "indoceiss",
-    title: "INDOCEISS NgabuburIT",
-    date: "Feb 10 2026",
-    image: "/images/cer_3.png",
-    descriptionEn: "This is a placeholder for the seventh achievement.",
-    descriptionId: "Pengharagaan atas partisipasi dalam kegiatan webinar NgabuburIT yang diselenggarakan oleh INDOCEISS (Indonesia Computer Engineering Student Society) dengan tema Teknologi SynthID dalam menjaga integritas konten visual",
-    organizer: "INDOCEISS",
-    location: "Zoom [Online]",
-    role: "Participant",
-    topic: "AI Content Visual",
-    duration: "1 H",
-  },
-  {
-    id: "gemini-k12",
-    title: "Gemini K12",
-    date: "Sep 21 2026",
-    image: "/images/cer_4.png",
-    descriptionEn: "Certificate of appreciation for completing and demonstrating knowledge, skills, and basic abilities in using artificial intelligence (AI) technology Gemini",
-    descriptionId: "Sertifikat pengharagaan atas menyelesaikan  dan mendemostrasikan pengetahuan, keterampilan, dan kemampuan dasar dalam menggunakan teknologi kecerdasan buatan (AI) Gemini",
-    organizer: "N/A",
-    location: "N/A",
-    role: "Participant",
-    topic: "AI For Education",
-    duration: "N/A",
-  },
-
-];
-
 export default function Achievements() {
+  const { data: achievements = initialAchievements as Achievement[] } = useSWR<Achievement[]>(
+    "/api/achievements",
+    fetcher,
+    {
+      fallbackData: initialAchievements as Achievement[],
+      revalidateOnFocus: true,
+    }
+  );
   const [lang, setLang] = useState<"EN" | "ID">("EN");
   const [selected, setSelected] = useState<Achievement | null>(null);
 
@@ -218,7 +121,7 @@ export default function Achievements() {
                 </div>
                 <div className={styles.descRow}>
                   <span className={styles.descLabel}>File</span>
-                  <span className={styles.descValue}>N/A</span>
+                  <span className={styles.descValue}>{selected.image ? selected.image.split("/").pop() : "N/A"}</span>
                 </div>
                 <div className={styles.descRow}>
                   <span className={styles.descLabel}>Date</span>

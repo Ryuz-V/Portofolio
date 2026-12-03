@@ -11,52 +11,6 @@
   margin: 0 auto;
 }
 
-/* ─── LOCK SCREEN / AUTH ─── */
-.lockScreen {
-  min-height: 80vh;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-}
-
-.lockCard {
-  background: rgba(18, 18, 24, 0.95);
-  border: 1px solid rgba(0, 187, 250, 0.3);
-  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.8), 0 0 25px rgba(0, 187, 250, 0.15);
-  border-radius: 16px;
-  padding: 2.5rem;
-  width: 100%;
-  max-width: 440px;
-  text-align: center;
-  backdrop-filter: blur(12px);
-}
-
-.lockIcon {
-  font-size: 2.5rem;
-  margin-bottom: 1rem;
-  display: inline-block;
-  animation: pulseLock 2s infinite ease-in-out;
-}
-
-@keyframes pulseLock {
-  0%, 100% { transform: scale(1); }
-  50% { transform: scale(1.08); }
-}
-
-.lockTitle {
-  font-size: 1.4rem;
-  font-weight: 700;
-  color: #fff;
-  margin-bottom: 0.5rem;
-  letter-spacing: -0.02em;
-}
-
-.lockSubtitle {
-  font-size: 0.85rem;
-  color: #888;
-  margin-bottom: 2rem;
-}
-
 .formGroup {
   display: flex;
   flex-direction: column;
@@ -73,23 +27,39 @@
   letter-spacing: 0.05em;
 }
 
-.input, .textarea {
+.input, .textarea, .select {
   background: rgba(255, 255, 255, 0.04);
   border: 1px solid rgba(255, 255, 255, 0.12);
   color: #fff;
-  padding: 0.75rem 1rem;
+  padding: 0.72rem 0.95rem;
   border-radius: 8px;
   font-size: 0.9rem;
   font-family: inherit;
-  transition: all 0.2s ease;
+  transition: border-color 0.2s ease, background 0.2s ease;
   width: 100%;
 }
 
-.input:focus, .textarea:focus {
+.select option {
+  background: #121218;
+  color: #fff;
+}
+
+.input:focus, .textarea:focus, .select:focus {
   outline: none;
   border-color: #00bbfa;
-  box-shadow: 0 0 12px rgba(0, 187, 250, 0.3);
   background: rgba(0, 187, 250, 0.03);
+}
+
+.formRow2 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.9rem;
+}
+
+@media (max-width: 640px) {
+  .formRow2 {
+    grid-template-columns: 1fr;
+  }
 }
 
 .textarea {
@@ -427,5 +397,226 @@
   text-align: center;
   padding: 4rem 2rem;
   color: #71717a;
+}
+
+/* ─── SECTION NAVIGATION BAR ─── */
+.sectionNav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-bottom: 1.75rem;
+  padding: 0.5rem;
+  background: rgba(18, 18, 24, 0.75);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 10px;
+}
+
+.sectionBtn {
+  background: transparent;
+  border: 1px solid transparent;
+  color: #a1a1aa;
+  font-size: 0.86rem;
+  font-weight: 600;
+  padding: 0.55rem 0.95rem;
+  border-radius: 7px;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  transition: color 0.18s ease, background 0.18s ease, border-color 0.18s ease;
+}
+
+.sectionBtn:hover {
+  color: #fff;
+  background: rgba(255, 255, 255, 0.05);
+}
+
+.sectionBtn:focus-visible,
+.tabBtn:focus-visible,
+.primaryBtn:focus-visible,
+.secondaryBtn:focus-visible,
+.dangerBtn:focus-visible {
+  outline: 2px solid #00bbfa;
+  outline-offset: 2px;
+}
+
+.activeSection {
+  color: #00bbfa;
+  background: rgba(0, 187, 250, 0.12);
+  border-color: rgba(0, 187, 250, 0.3);
+}
+
+.countBadge {
+  font-size: 0.72rem;
+  font-weight: 700;
+  padding: 0.1rem 0.45rem;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.08);
+  color: #d4d4d8;
+}
+
+.activeSection .countBadge {
+  background: rgba(0, 187, 250, 0.22);
+  color: #00bbfa;
+}
+
+/* ─── HELPER UI ELEMENTS ─── */
+.iconPickerGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(84px, 1fr));
+  gap: 0.5rem;
+  margin-top: 0.35rem;
+}
+
+.iconOption {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.35rem;
+  padding: 0.65rem 0.35rem;
+  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.09);
+  color: #a1a1aa;
+  font-size: 0.7rem;
+  cursor: pointer;
+  transition: border-color 0.15s ease, background 0.15s ease, color 0.15s ease;
+}
+
+.iconOption:hover {
+  border-color: rgba(255, 255, 255, 0.22);
+  color: #fff;
+}
+
+.iconOptionActive {
+  border-color: #00bbfa;
+  background: rgba(0, 187, 250, 0.12);
+  color: #fff;
+}
+
+.colorRow {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+}
+
+.colorSwatchInput {
+  width: 44px;
+  height: 40px;
+  padding: 2px;
+  border-radius: 8px;
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  background: rgba(255, 255, 255, 0.04);
+  cursor: pointer;
+}
+
+.rowThumb {
+  width: 56px;
+  height: 42px;
+  border-radius: 6px;
+  object-fit: cover;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  background: #141418;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #a1a1aa;
+  font-size: 0.7rem;
+  font-weight: 700;
+}
+
+.miniTag {
+  display: inline-block;
+  font-size: 0.72rem;
+  font-weight: 600;
+  padding: 0.15rem 0.5rem;
+  border-radius: 4px;
+  background: rgba(255, 255, 255, 0.07);
+  color: #d4d4d8;
+}
+
+.previewCardBox {
+  background: #141414;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  overflow: hidden;
+}
+
+.previewCardHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  padding: 0.65rem 0.9rem;
+  background: #1c1c24;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.07);
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: #f4f4f5;
+}
+
+.previewCardBody {
+  padding: 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.docList {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  margin-top: 0.5rem;
+}
+
+.docListItem {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  padding: 0.45rem 0.75rem;
+  border-radius: 6px;
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  font-size: 0.78rem;
+  color: #d4d4d8;
+}
+
+.subHeading {
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: #00bbfa;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  margin: 1.25rem 0 0.75rem;
+  padding-top: 0.9rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.07);
+}
+
+@media (max-width: 720px) {
+  .dashHeader {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1rem;
+  }
+
+  .headerActions {
+    flex-wrap: wrap;
+  }
+
+  .feedItemRow {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .feedItemActions {
+    width: 100%;
+    justify-content: flex-end;
+  }
+
+  .feedItemSnippet {
+    max-width: 100%;
+  }
 }
 

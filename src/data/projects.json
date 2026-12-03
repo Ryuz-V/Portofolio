@@ -1,0 +1,79 @@
+[
+  {
+    "id": "Lacelux",
+    "name": "Lacelux",
+    "subtitle": "Shoe Store Website",
+    "tag": "Website",
+    "color": "#7c3aed",
+    "thumbnail": "https://res.cloudinary.com/yhwdbquf/video/upload/v1789699047/0401.mp4",
+    "description": {
+      "EN": "Lacelux is a footwear website inspired by Foot Locker and Puma, featuring a modern, dynamic, and responsive design. The website is developed using HTML, CSS, and JavaScript to provide a smooth and interactive user experience. Lacelux showcases a variety of footwear products with an appealing design, simple navigation, and a layout inspired by modern fashion websites.",
+      "ID": "Lacelux adalah website sepatu yang mengambil referensi desain dari Foot Locker dan Puma, dengan tampilan modern, dinamis, dan responsif. Website ini dikembangkan menggunakan teknologi HTML, CSS, dan JavaScript untuk menciptakan pengalaman pengguna yang nyaman dan interaktif. Lacelux menampilkan berbagai produk sepatu dengan desain yang menarik, navigasi yang sederhana, serta layout yang disesuaikan dengan tren website fashion modern."
+    },
+    "tags": ["Website", "E-Commerce", "Node"],
+    "github": {
+      "repo": "https://github.com/Ryuz-V/Lacelux.git",
+      "docs": "N/A",
+      "language": "HTML, CSS, Java Script, Node, Python, MongoDB",
+      "commits": "N/A",
+      "stargazers": "N/A",
+      "created": "N/A"
+    },
+    "personalComment": {
+      "EN": "I built this portfolio to have a central place for my work. I chose to build it from scratch to have full control over the design and functionality.",
+      "ID": "Saya membangun portofolio ini agar memiliki tempat terpusat untuk karya saya. Saya memilih untuk membangunnya dari awal agar memiliki kontrol penuh atas desain dan fungsionalitas."
+    },
+    "liveDemoUrl": "https://example.com"
+  },
+  {
+    "id": "discord-bot",
+    "name": "Discord Bot",
+    "subtitle": "Discord Music Bot",
+    "tag": "Automation",
+    "color": "#3b82f6",
+    "thumbnail": "/images/music_bot.png",
+    "description": {
+      "EN": "A Discord music bot written in Python using discord.py and yt-dlp. This bot provides high-quality audio streaming from various sources with a comprehensive set of playback commands. The main features I’m proud of in this bot include a more modern, user-friendly UI and features such as radio, playlists, autoplay, and other standard music features commonly found in music apps.",
+      "ID": "Bot musik Discord yang ditulis dalam bahasa Python menggunakan discord.py dan yt-dlp. Bot ini menyediakan streaming audio berkualitas tinggi dari berbagai sumber dengan serangkaian perintah pemutaran yang lengkap. Fitur utama yang kubanggakan dalam bot ini UI button yang lebih moderen,Ramah untuk pengguna dan fitur seperti radui,playlist,autoplay dan lainnya yang lengkap seperti pada musik pada umumnya."
+    },
+    "tags": ["Bot-Discord", "Bot", "Discord"],
+    "github": {
+      "repo": "Ryuz-V/melodix",
+      "docs": "N/A",
+      "language": "Python",
+      "commits": "N/A",
+      "stargazers": "N/A",
+      "created": "N/A"
+    },
+    "personalComment": {
+      "EN": "Creating a music bot was a fun challenge to understand asynchronous programming in Python and interacting with voice channels.",
+      "ID": "Membuat bot musik adalah tantangan yang menyenangkan untuk memahami pemrograman asinkron dalam Python dan berinteraksi dengan saluran suara."
+    }
+  },
+  {
+    "id": "lyric-discord",
+    "name": "Status Discord",
+    "subtitle": "Discord Bot Status",
+    "tag": "Utility",
+    "color": "#f59e0b",
+    "thumbnail": "/images/unnamed.webp",
+    "description": {
+      "EN": "A project that lets you turn your Discord status into a place to display song lyrics when you play music on Spotify",
+      "ID": "Sebuah Project yang mampu membuat status discord kalian menjadi tempat lyric music saat kalian mainkan di spotify"
+    },
+    "tags": ["Integration", "Bot", "Bot-Discord", "Tools"],
+    "github": {
+      "repo": "https://github.com/Ryuz-V/lyrics-status-discord.git",
+      "docs": "N/A",
+      "language": "Java Script",
+      "commits": "N/A",
+      "stargazers": "N/A",
+      "created": "N/A"
+    },
+    "personalComment": {
+      "EN": "This project allowed me to work closely with a community group to meet their specific needs for an online presence.",
+      "ID": "Proyek ini memungkinkan saya bekerja sama erat dengan kelompok komunitas untuk memenuhi kebutuhan spesifik mereka akan kehadiran daring."
+    }
+  }
+]
+
