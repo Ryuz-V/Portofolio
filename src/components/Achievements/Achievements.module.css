@@ -200,6 +200,25 @@
 @media (max-width: 600px) {
   .grid {
     grid-template-columns: 1fr;
+    grid-auto-rows: auto;
+  }
+
+  .aboutContent,
+  .panelContent {
+    padding: 1rem;
+  }
+
+  .descRow {
+    flex-direction: column;
+    gap: 4px;
+  }
+
+  .descLabel {
+    width: auto;
+  }
+
+  .descValue {
+    text-align: left;
   }
 }
 

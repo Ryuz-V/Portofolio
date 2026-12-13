@@ -107,6 +107,17 @@
   gap: 16px;
 }
 
+@media (max-width: 540px) {
+  .panelContent {
+    padding: 1rem;
+  }
+
+  .grid {
+    grid-template-columns: repeat(auto-fill, minmax(96px, 1fr));
+    gap: 12px;
+  }
+}
+
 .card {
   background: #141414; 
   border: 1px solid rgba(255, 255, 255, 0.07);

@@ -253,8 +253,12 @@
 
 /* ─── RESPONSIVE ───────────────────────────────────────────────────────────── */
 @media (max-width: 768px) {
+  .viewerBody {
+    padding: 12px;
+  }
+
   .paper {
-    padding: 24px;
+    padding: 18px;
   }
   
   .entryHeader {

@@ -471,9 +471,40 @@
 
   .aboutContent {
     flex-direction: column;
+    padding: 1rem;
+    gap: 1.25rem;
   }
 
   .aboutIllustration {
-    width: 250px;
+    width: min(250px, 100%);
+  }
+
+  .cardBody {
+    height: auto;
+    min-height: 220px;
+    max-height: 360px;
+  }
+
+  .codeBlock {
+    overflow-x: auto;
+  }
+
+  .boxContent {
+    padding: 1rem;
+  }
+}
+
+@media (max-width: 540px) {
+  .descRow {
+    flex-direction: column;
+    gap: 4px;
+  }
+
+  .descLabel {
+    width: auto;
+  }
+
+  .descValue {
+    text-align: left;
   }
 }

@@ -70,7 +70,7 @@
 
 .statsGrid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(140px, 100%), 1fr));
   gap: 1rem;
   margin-bottom: 1.5rem;
 }
@@ -169,7 +169,7 @@
 /* Github Pinned */
 .pinnedGrid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(260px, 100%), 1fr));
   gap: 1rem;
   margin-top: 1rem;
 }
@@ -253,7 +253,20 @@
 
 /* Responsive */
 @media (max-width: 768px) {
+  .container {
+    gap: 2rem;
+    padding-bottom: 2rem;
+  }
+
   .heroTitle {
-    font-size: 1.8rem;
+    font-size: clamp(1.35rem, 6vw, 1.8rem);
+  }
+
+  .heroDesc {
+    font-size: 0.94rem;
+  }
+
+  .skillTab {
+    min-height: 40px;
   }
 }

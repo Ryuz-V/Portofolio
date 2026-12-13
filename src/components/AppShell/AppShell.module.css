@@ -1,0 +1,92 @@
+.shell {
+  background-color: transparent;
+  min-height: 100dvh;
+  color: #fff;
+  width: 100%;
+}
+
+.layoutRow {
+  width: 100%;
+  display: flex;
+  min-width: 0;
+}
+
+.sidebarContainer {
+  width: 330px;
+  flex-shrink: 0;
+  position: fixed;
+  top: 0;
+  left: 0;
+  height: 100dvh;
+  z-index: 1000;
+}
+
+.contentColumn {
+  flex-grow: 1;
+  margin-left: 330px;
+  width: calc(100% - 330px);
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  min-height: 100dvh;
+}
+
+.mainContent {
+  padding: 6rem 2rem 2rem 2rem;
+  overflow-x: hidden;
+  width: 100%;
+  min-width: 0;
+  box-sizing: border-box;
+}
+
+.backdrop {
+  display: none;
+}
+
+/* ── Tablet & Mobile: Hide fixed sidebar, show via hamburger drawer ─────────── */
+@media (max-width: 1024px) {
+  .sidebarContainer {
+    width: min(310px, 84vw);
+    background-color: #07070b;
+    box-shadow: 8px 0 32px rgba(0, 0, 0, 0.85);
+    transform: translateX(-100%);
+    transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1);
+    visibility: hidden;
+  }
+
+  .sidebarOpen {
+    transform: translateX(0);
+    visibility: visible;
+  }
+
+  .backdrop {
+    display: block;
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.68);
+    backdrop-filter: blur(3px);
+    z-index: 999;
+  }
+
+  .contentColumn {
+    margin-left: 0;
+    width: 100%;
+  }
+
+  .mainContent {
+    padding: 5.5rem 1.25rem 2.5rem 1.25rem;
+  }
+}
+
+@media (max-width: 640px) {
+  .mainContent {
+    padding: 4.9rem 0.85rem 5.5rem 0.85rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .sidebarContainer {
+    transition: none;
+  }
+}
+

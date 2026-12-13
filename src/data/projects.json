@@ -1,5 +1,35 @@
 [
   {
+    "id": "pos-for-cashier-restaurant",
+    "name": "POS For Cashier Restaurant",
+    "subtitle": "POS Website & App",
+    "tag": "(STILL FIXED)",
+    "color": "#298807",
+    "thumbnail": "",
+    "type": "preview",
+    "description": {
+      "EN": "",
+      "ID": ""
+    },
+    "tags": [
+      "POS",
+      "Webiste",
+      "App"
+    ],
+    "github": {
+      "repo": "N/A",
+      "docs": "N/A",
+      "language": "N/A",
+      "commits": "N/A",
+      "stargazers": "N/A",
+      "created": "N/A"
+    },
+    "personalComment": {
+      "EN": "",
+      "ID": ""
+    }
+  },
+  {
     "id": "Lacelux",
     "name": "Lacelux",
     "subtitle": "Shoe Store Website",
@@ -10,7 +40,11 @@
       "EN": "Lacelux is a footwear website inspired by Foot Locker and Puma, featuring a modern, dynamic, and responsive design. The website is developed using HTML, CSS, and JavaScript to provide a smooth and interactive user experience. Lacelux showcases a variety of footwear products with an appealing design, simple navigation, and a layout inspired by modern fashion websites.",
       "ID": "Lacelux adalah website sepatu yang mengambil referensi desain dari Foot Locker dan Puma, dengan tampilan modern, dinamis, dan responsif. Website ini dikembangkan menggunakan teknologi HTML, CSS, dan JavaScript untuk menciptakan pengalaman pengguna yang nyaman dan interaktif. Lacelux menampilkan berbagai produk sepatu dengan desain yang menarik, navigasi yang sederhana, serta layout yang disesuaikan dengan tren website fashion modern."
     },
-    "tags": ["Website", "E-Commerce", "Node"],
+    "tags": [
+      "Website",
+      "E-Commerce",
+      "Node"
+    ],
     "github": {
       "repo": "https://github.com/Ryuz-V/Lacelux.git",
       "docs": "N/A",
@@ -36,9 +70,13 @@
       "EN": "A Discord music bot written in Python using discord.py and yt-dlp. This bot provides high-quality audio streaming from various sources with a comprehensive set of playback commands. The main features I’m proud of in this bot include a more modern, user-friendly UI and features such as radio, playlists, autoplay, and other standard music features commonly found in music apps.",
       "ID": "Bot musik Discord yang ditulis dalam bahasa Python menggunakan discord.py dan yt-dlp. Bot ini menyediakan streaming audio berkualitas tinggi dari berbagai sumber dengan serangkaian perintah pemutaran yang lengkap. Fitur utama yang kubanggakan dalam bot ini UI button yang lebih moderen,Ramah untuk pengguna dan fitur seperti radui,playlist,autoplay dan lainnya yang lengkap seperti pada musik pada umumnya."
     },
-    "tags": ["Bot-Discord", "Bot", "Discord"],
+    "tags": [
+      "Bot-Discord",
+      "Bot",
+      "Discord"
+    ],
     "github": {
-      "repo": "Ryuz-V/melodix",
+      "repo": "https://github.com/Ryuz-V/Discord-Bot-Music.git",
       "docs": "N/A",
       "language": "Python",
       "commits": "N/A",
@@ -48,7 +86,8 @@
     "personalComment": {
       "EN": "Creating a music bot was a fun challenge to understand asynchronous programming in Python and interacting with voice channels.",
       "ID": "Membuat bot musik adalah tantangan yang menyenangkan untuk memahami pemrograman asinkron dalam Python dan berinteraksi dengan saluran suara."
-    }
+    },
+    "type": "preview"
   },
   {
     "id": "lyric-discord",
@@ -61,7 +100,12 @@
       "EN": "A project that lets you turn your Discord status into a place to display song lyrics when you play music on Spotify",
       "ID": "Sebuah Project yang mampu membuat status discord kalian menjadi tempat lyric music saat kalian mainkan di spotify"
     },
-    "tags": ["Integration", "Bot", "Bot-Discord", "Tools"],
+    "tags": [
+      "Integration",
+      "Bot",
+      "Bot-Discord",
+      "Tools"
+    ],
     "github": {
       "repo": "https://github.com/Ryuz-V/lyrics-status-discord.git",
       "docs": "N/A",
@@ -76,4 +120,3 @@
     }
   }
 ]
-

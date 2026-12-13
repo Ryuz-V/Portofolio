@@ -34,14 +34,51 @@
   justify-content: space-between;
   /* Memberi jarak otomatis antar ujung kiri dan kanan */
   align-items: center;
-  gap: 2rem;
+  gap: 1.5rem;
   /* Memberi batas tabrakan dengan social link di ujung kanan */
+  min-width: 0;
+}
+
+.hamburgerBtn {
+  display: none;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  flex-shrink: 0;
+  background-color: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 0;
+  color: #d4d4d8;
+  cursor: pointer;
+  transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease;
+}
+
+.hamburgerBtn:hover {
+  background-color: rgba(255, 255, 255, 0.08);
+  border-color: rgba(255, 255, 255, 0.25);
+  color: #ffffff;
+}
+
+.hamburgerBtn:active {
+  background-color: rgba(255, 255, 255, 0.12);
+}
+
+.hamburgerBtn:focus-visible {
+  outline: 2px solid #00bbfa;
+  outline-offset: 2px;
+}
+
+.hamburgerBtn svg {
+  width: 20px;
+  height: 20px;
 }
 
 .socialLinks {
   display: flex;
   gap: 1.5rem;
   align-items: center;
+  flex-shrink: 0;
 }
 
 .socialLinks a {
@@ -56,13 +93,19 @@
   color: #fff;
 }
 
+.socialLinks a:focus-visible {
+  outline: 2px solid #00bbfa;
+  outline-offset: 3px;
+}
+
 /* NEW LEFT SECTION STYLES */
 
 .leftSection {
   display: flex;
   align-items: center;
-  gap: 1.5rem;
+  gap: 1.25rem;
   flex-grow: 1;
+  min-width: 0;
   /* Melebar memonopoli seluruh ruang horisontal Navbar */
 }
 
@@ -188,10 +231,74 @@
   font-size: 0.85rem;
   color: #a0a0a0;
   font-weight: 500;
+  white-space: nowrap;
 }
 
 .timeWidget svg {
   width: 16px;
   height: 16px;
   color: #888;
+}
+
+/* ── Responsive Navbar ──────────────────────────────────────────────────── */
+@media (max-width: 1024px) {
+  .navbar {
+    left: 0;
+    width: 100%;
+    padding: 0.95rem 1.25rem;
+  }
+
+  .hamburgerBtn {
+    display: inline-flex;
+  }
+
+  .container {
+    gap: 1rem;
+  }
+
+  .leftSection {
+    gap: 0.9rem;
+  }
+
+  .socialLinks {
+    gap: 1rem;
+  }
+}
+
+@media (max-width: 820px) {
+  .hideBelowTablet {
+    display: none;
+  }
+}
+
+@media (max-width: 600px) {
+  .navbar {
+    padding: 0.65rem 0.85rem;
+  }
+
+  .hamburgerBtn {
+    width: 44px;
+    height: 44px;
+  }
+
+  .container {
+    gap: 0.65rem;
+  }
+
+  .leftSection {
+    gap: 0.6rem;
+  }
+
+  .hideBelowPhone {
+    display: none;
+  }
+
+  .socialLinks {
+    gap: 0.35rem;
+  }
+
+  .socialLinks a {
+    min-width: 34px;
+    min-height: 40px;
+  }
 }

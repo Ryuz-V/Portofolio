@@ -1,5 +1,19 @@
 [
   {
+    "id": "belajar-dasar-pemograman-web",
+    "title": "Belajar Dasar Pemograman Web",
+    "date": "Sep 4 2026",
+    "image": "/images/achievements/1796305331872-Screenshot_2026-11-10_002951.png",
+    "descriptionEn": "Learn the basics of web programming, covering topics such as HTML, CSS, deployment, and servers",
+    "descriptionId": "Belajar Dasar pemograman Website yang berisi dengan topik penggunaan html,css,deployment, dan server",
+    "organizer": "Dicoding",
+    "location": "Online",
+    "role": "Participant",
+    "topic": "Web Development",
+    "duration": "N/A",
+    "documentation": []
+  },
+  {
     "id": "azure-ai",
     "title": "Preparation Course for Azure AI Fundamentals (AI-900)",
     "date": "Fri, Jul 25 2025",
@@ -104,4 +118,3 @@
     "duration": "N/A"
   }
 ]
-

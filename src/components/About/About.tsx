@@ -209,7 +209,7 @@ export default function About() {
 
             {/* ------------------ GITHUB SECTION ------------------ */}
             <section>
-                <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}>
+                <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap', gap: '0.5rem', marginBottom: '0.5rem' }}>
                     <div>
                         <h2 className={styles.sectionTitle}><FaGithub /> Aktivitas GitHub</h2>
                         <p className={styles.sectionSubtitle}>Kontribusi open source, repositori, dan aktivitas coding selama setahun terakhir.</p>
@@ -307,7 +307,7 @@ export default function About() {
 
             {/* ------------------ WAKATIME SECTION ------------------ */}
             <section>
-                <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}>
+                <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap', gap: '0.5rem', marginBottom: '0.5rem' }}>
                     <div>
                         <h2 className={styles.sectionTitle}><FiClock /> Statistik WakaTime</h2>
                         <p className={styles.sectionSubtitle}>Aktivitas coding selama 7 hari terakhir.</p>
