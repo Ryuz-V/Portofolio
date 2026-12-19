@@ -91,13 +91,29 @@ export default function Sidebar({ onClose }: SidebarProps) {
           Resume
         </div>
 
-        <Link
-          href="/memory"
-          onClick={handleNavClick}
-          className={`${styles.navItem} ${pathname === "/memory" ? styles.activeNav : ""}`}
-        >
+        <div className={styles.disabledNav}>
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><ellipse cx="12" cy="5" rx="9" ry="3"></ellipse><path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"></path><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"></path></svg>
           Memory
+        </div>
+        <Link
+          href="/lobby"
+          onClick={handleNavClick}
+          className={`${styles.navItem} ${pathname === "/lobby" ? styles.activeNav : ""}`}
+        >
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+            <defs>
+              <mask id="lobby-chat-mask">
+                <rect width="24" height="24" fill="white" />
+                <ellipse cx="15" cy="16" rx="7.5" ry="6.2" fill="black" />
+              </mask>
+            </defs>
+            <path
+              mask="url(#lobby-chat-mask)"
+              d="M10 3C5.03 3 1 6.13 1 10c0 1.85.92 3.53 2.42 4.78-.28 1.15-.92 2.22-1.85 2.95-.2.16-.1.48.15.5 1.58.13 3.2-.35 4.48-1.15.88.27 1.82.42 2.8.42 4.97 0 9-3.13 9-7s-4.03-7-9-7z"
+            />
+            <path d="M15 10.5c-3.87 0-7 2.46-7 5.5s3.13 5.5 7 5.5c.85 0 1.66-.12 2.41-.34 1.05.68 2.38 1.08 3.68.97.2-.02.29-.27.13-.41-.76-.63-1.29-1.52-1.52-2.48 1.24-1.01 2-2.38 2-3.74 0-3.04-3.13-5.5-7-5.5z" />
+          </svg>
+          Lobby
         </Link>
         <Link
           href="/contact"

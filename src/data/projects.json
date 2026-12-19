@@ -1,5 +1,38 @@
 [
   {
+    "id": "error-sound-fx",
+    "name": "Error Sound FX",
+    "subtitle": "Extension",
+    "tag": "Tools",
+    "color": "#8d2e8e",
+    "thumbnail": "/images/projects/1797497497918-Screenshot_2026-12-14_143946.png",
+    "type": "code",
+    "code": "async function pickCustomSound(audioPlayer: AudioPlayer, target: SoundTarget): Promise<void> {\n  const meta = TARGET_SETTING_KEYS[target];\n  const uris = await vscode.window.showOpenDialog({\n    canSelectFiles: true,\n    canSelectFolders: false,\n    canSelectMany: true,\n    openLabel: `Select ${meta.label} Audio File (.wav / .mp3)`,\n    filters: {\n      Audio: ['wav', 'mp3']\n    }\n  });\n\n  if (!uris || uris.length === 0) {\n    return;\n  }",
+    "language": "ts",
+    "description": {
+      "EN": "Error Sound FX is a project extension for developers with a sense of humor; this project plays a sound whenever there’s an error in code snippets, debugging, or the terminal.",
+      "ID": "Error Sound FX is a project extension for developers with a sense of humor; this project plays a sound whenever there’s an error in code snippets, debugging, or the terminal."
+    },
+    "tags": [
+      "Tools",
+      "Extension",
+      "Vscode",
+      "Antigravity"
+    ],
+    "github": {
+      "repo": "https://github.com/Ryuz-V/Error-Sound-FX.git",
+      "docs": "N/A",
+      "language": "Vscode, TypeScript, NodeJs",
+      "commits": "N/A",
+      "stargazers": "N/A",
+      "created": "Dec 3 2026"
+    },
+    "personalComment": {
+      "EN": "This project is really just a test because I want to learn how to publish tools in VS Code.",
+      "ID": "Project ini sebenarnya cuman testing karna pengen tau gimana cara publish tools di vscode"
+    }
+  },
+  {
     "id": "pos-for-cashier-restaurant",
     "name": "POS For Cashier Restaurant",
     "subtitle": "POS Website & App",

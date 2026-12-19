@@ -86,10 +86,80 @@ export const renderContactIcon = (name: string, customIcon?: string | null) => {
         />
       </svg>
     );
-    case 'anilist': return <svg viewBox="0 0 24 24" fill="#3db4f2" width="32" height="32"><path d="M17.5 2H6.5C4 2 2 4 2 6.5v11C2 20 4 22 6.5 22h11c2.5 0 4.5-2 4.5-4.5v-11C22 4 20 2 17.5 2zM12 18.5a6.5 6.5 0 1 1 0-13 6.5 6.5 0 0 1 0 13z" /><path d="M12 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8z" fill="#fff" /></svg>;
-    case 'mail': return <svg viewBox="0 0 24 24" fill="#ea4335" width="32" height="32"><path d="M24 5.457v13.909c0 .904-.732 1.636-1.636 1.636h-3.819V11.73L12 16.64l-6.545-4.91v9.273H1.636A1.636 1.636 0 010 19.366V5.457c0-2.023 2.309-3.178 3.927-1.964L5.455 4.64 12 9.548l6.545-4.91 1.528-1.145C21.69 2.28 24 3.434 24 5.457z" /></svg>;
+    case 'anilist': return <svg viewBox="0 0 24 24" width="32" height="32"><circle cx="12" cy="12" r="12" fill="#1f2631" /><g transform="translate(4.8, 5.2) scale(0.6)"><path fill="#02a9ff" d="M17.213 2.943h-4.63v18.113h11.417v-4.23h-6.787V2.943z" /><path fill="#ffffff" d="M6.361 2.943L0 21.056h4.96l1.086-3.117h5.433l1.044 3.117h4.918L11.08 2.943H6.361zm.651 11.124l1.737-5.226 1.751 5.226H7.012z" /></g></svg>;
+         case 'mail':
+      return (
+        <svg viewBox="0 0 24 24" width="42" height="42" aria-hidden="true">
+          <defs>
+            <clipPath id="mail-classic-clip">
+              <rect x="2" y="4.5" width="20" height="15" rx="2" />
+            </clipPath>
+          </defs>
+          <g clipPath="url(#mail-classic-clip)">
+            <rect x="2" y="4.5" width="20" height="15" fill="#eeede2" />
+            <polygon points="12,14.2 19.6,7.8 19.6,19.5" fill="#b4b3a8" />
+            <line
+              x1="12"
+              y1="14.2"
+              x2="4.4"
+              y2="19.5"
+              stroke="#c9c8bc"
+              strokeWidth="0.45"
+            />
+            <polygon points="3.5,4.5 20.5,4.5 12,11.2" fill="#f1f0e6" />
+            <polygon points="2,4.5 4.4,4.5 4.4,19.5 2,19.5" fill="#df4b3c" />
+            <polygon points="19.6,7.8 22,6.1 22,19.5 19.6,19.5" fill="#b83628" />
+            <polygon
+              points="2,4.5 3.6,4.5 12,11.2 20.4,4.5 22,4.5 22,6.4 12,14.3 2,6.4"
+              fill="#df4b3c"
+            />
+          </g>
+        </svg>
+      );
     case 'sponsor': return <svg viewBox="0 0 24 24" fill="none" stroke="#ea4c89" strokeWidth="2" width="32" height="32" strokeLinecap="round" strokeLinejoin="round"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z" /></svg>;
-    case 'myanimelist': return <svg viewBox="0 0 24 24" width="32" height="32"><rect width="24" height="24" rx="4" fill="#2e51a2" /><text x="12" y="15.5" textAnchor="middle" fill="#ffffff" fontSize="8.5" fontWeight="800" fontFamily="sans-serif">MAL</text></svg>;
+      case 'myanimelist':
+        return (
+          <svg viewBox="0 0 24 24" width="38" height="38" aria-hidden="true">
+            <defs>
+              <clipPath id="mal-classic-clip">
+                <rect x="0" y="0" width="24" height="24" rx="4.5" />
+              </clipPath>
+              <linearGradient id="mal-shadow-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stopColor="#172c61" stopOpacity="0.48" />
+                <stop offset="100%" stopColor="#172c61" stopOpacity="0" />
+              </linearGradient>
+            </defs>
+            <g clipPath="url(#mal-classic-clip)">
+              {/* Latar biru MAL */}
+              <rect x="0" y="0" width="24" height="24" fill="#2e51a2" />
+
+              {/* Bayangan diagonal memanjang */}
+              <polygon
+                points="2.6,15.6 13.8,24 24,24 24,15.7 21.4,15.6 17.5,15.6 12.1,16.9 9.4,15.6"
+                fill="url(#mal-shadow-grad)"
+              />
+
+              {/* Huruf M */}
+              <path
+                fill="#f2f3f5"
+                d="M2.6 8.6h2.25l1.95 3.45 1.95-3.45H11v6.8H9.15v-3.6l-2.3 3.35h-0.1L4.45 11.8v3.6H2.6V8.6z"
+              />
+
+              {/* Huruf A (kaki kiri sedikit memanjang ke bawah) */}
+              <path
+                fill="#f2f3f5"
+                d="M13.55 8.6h1.9l2.05 6.8h-1.95l-0.42-1.6h-2.05l-0.6 3.05-1.6-0.8 2.2-7.3zm-0.05 3.45h1.32l-0.65-2.32-0.67 2.32z"
+              />
+
+              {/* Huruf L (beri jarak aman ~2.6 dari tepi kanan) */}
+              <path
+                fill="#f2f3f5"
+                d="M18.2 8.6h1.88v4.85h1.32v1.95H18.2V8.6z"
+              />
+            </g>
+          </svg>
+        );
+
     case 'youtube': return <svg viewBox="0 0 24 24" fill="#ff0000" width="32" height="32"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z" /></svg>;
     case 'tiktok': return <svg viewBox="0 0 24 24" fill="#ffffff" width="32" height="32"><path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64 2.93 2.93 0 0 1 .88.13V9.4a6.84 6.84 0 0 0-1-.05A6.33 6.33 0 0 0 5 20.1a6.34 6.34 0 0 0 10.86-4.43v-7a8.16 8.16 0 0 0 4.77 1.52v-3.4a4.85 4.85 0 0 1-1-.1z" /></svg>;
     case 'telegram': return <svg viewBox="0 0 24 24" fill="#26a5e4" width="32" height="32"><path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z" /></svg>;

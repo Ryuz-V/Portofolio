@@ -102,19 +102,6 @@ export default function Memory() {
         </div>
       </div>
 
-      <div className={styles.aboutPanel}>
-        <div className={styles.panelHeader}>
-          <span className={styles.panelTitle}>Memory Archive</span>
-        </div>
-        <div className={styles.aboutContent}>
-          <p>
-            {lang === "EN"
-              ? "A curated archive of moments, milestones, and snapshots I want to remember. Click any card to view its full story."
-              : "Arsip momen, perjalanan, dan potret pilihan yang ingin saya simpan. Klik kartu mana pun untuk melihat cerita lengkapnya."}
-          </p>
-        </div>
-      </div>
-
       {memories.length === 0 ? (
         <div className={styles.emptyPanel}>
           <p className={styles.emptyTitle}>[Archive Empty]</p>
